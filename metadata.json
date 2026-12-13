@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Mercer Advisory — Executive Showcase",
+  "description": "Bespoke architectural web showcase for executive advisory, corporate law, wealth management, and commercial real estate firms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
