@@ -3292,6 +3292,32 @@
     </div>
   </aside>
 
+  <!-- Tier 2 AI Concierge (Controlled by FIRM_CONFIG.tier2AiAgent.enabled) -->
+  <button class="t2-ai-launcher" id="t2AiLauncher" type="button" aria-label="Open Executive AI Concierge" style="display: none;">
+    <span class="t2-ai-dot"></span>
+    <span id="t2AiLauncherLabel">Ask Advisory Concierge</span>
+  </button>
+
+  <div class="t2-ai-backdrop" id="t2AiBackdrop"></div>
+  <aside class="t2-ai-drawer" id="t2AiDrawer" aria-label="Executive AI Concierge">
+    <div class="t2-ai-head">
+      <div>
+        <div class="t2-ai-head-kicker">Tier 2 Executive Concierge</div>
+        <h3 id="t2AiTitle">Advisory Concierge</h3>
+      </div>
+      <div class="t2-ai-head-actions">
+        <button class="t2-ai-btn-sm" id="t2AiClear" type="button">Clear</button>
+        <button class="t2-ai-btn-sm" id="t2AiClose" type="button" aria-label="Close AI Concierge">&times;</button>
+      </div>
+    </div>
+    <div class="t2-ai-msgs" id="t2AiMsgs"></div>
+    <div class="t2-ai-starters" id="t2AiStarters"></div>
+    <form class="t2-ai-composer" id="t2AiForm">
+      <input id="t2AiInput" type="text" placeholder="Ask about tax strategy, audits, or consultations..." autocomplete="off" />
+      <button class="t2-ai-send" id="t2AiSend" type="submit">Send</button>
+    </form>
+  </aside>
+
   <script>
     /* =====================================================================
        FIRM_CONFIG — CENTRALIZED WHITE-LABEL CONFIGURATION & VERTICAL PRESETS
@@ -6565,31 +6591,7 @@
     })();
   </script>
 
-  <!-- Tier 2 AI Concierge (Controlled by FIRM_CONFIG.tier2AiAgent.enabled) -->
-  <button class="t2-ai-launcher" id="t2AiLauncher" type="button" aria-label="Open Executive AI Concierge" style="display: none;">
-    <span class="t2-ai-dot"></span>
-    <span id="t2AiLauncherLabel">Ask Advisory Concierge</span>
-  </button>
 
-  <div class="t2-ai-backdrop" id="t2AiBackdrop"></div>
-  <aside class="t2-ai-drawer" id="t2AiDrawer" aria-label="Executive AI Concierge">
-    <div class="t2-ai-head">
-      <div>
-        <div class="t2-ai-head-kicker">Tier 2 Executive Concierge</div>
-        <h3 id="t2AiTitle">Advisory Concierge</h3>
-      </div>
-      <div class="t2-ai-head-actions">
-        <button class="t2-ai-btn-sm" id="t2AiClear" type="button">Clear</button>
-        <button class="t2-ai-btn-sm" id="t2AiClose" type="button" aria-label="Close AI Concierge">&times;</button>
-      </div>
-    </div>
-    <div class="t2-ai-msgs" id="t2AiMsgs"></div>
-    <div class="t2-ai-starters" id="t2AiStarters"></div>
-    <form class="t2-ai-composer" id="t2AiForm">
-      <input id="t2AiInput" type="text" placeholder="Ask about tax strategy, audits, or consultations..." autocomplete="off" />
-      <button class="t2-ai-send" id="t2AiSend" type="submit">Send</button>
-    </form>
-  </aside>
 
 </body>
 </html>
