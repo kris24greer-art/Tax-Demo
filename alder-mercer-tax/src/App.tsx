@@ -30,7 +30,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#faf9f6] text-[#19201d]">
+    <div className="min-h-screen bg-[#eae2d2] text-[#19201d]">
       <Header
         onNavigateSection={navigateToSection}
         onOpenPortal={() => setPortalOpen(true)}

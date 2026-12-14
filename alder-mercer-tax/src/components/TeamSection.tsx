@@ -6,11 +6,11 @@ export function TeamSection() {
     <section
       id="team"
       aria-labelledby="team-heading"
-      className="bg-[#142923] text-[#f6f5f0] py-20 sm:py-28"
+      className="bg-[#142923] text-[#efe8da] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
-          <h2 id="team-heading" className="type-heading text-[#f6f5f0]">
+          <h2 id="team-heading" className="type-heading text-[#efe8da]">
             Real advisors in Medford who know your name.
           </h2>
           <p className="mt-4 type-body text-[#c2cdc8]">
@@ -23,7 +23,7 @@ export function TeamSection() {
           {PARTNERS.map((partner) => (
             <article
               key={partner.name}
-              className="rounded-lg border border-white/[0.12] bg-[#1b362e] p-7 sm:p-8"
+              className="rounded-lg border border-[#efe8da]/[0.14] bg-[#1b362e] p-7 sm:p-8"
             >
               <div className="flex items-center gap-5">
                 <div className="h-[72px] w-[72px] shrink-0 overflow-hidden rounded-full border border-[#9ad1bd]/35 bg-[#142923]">
@@ -37,7 +37,7 @@ export function TeamSection() {
                   />
                 </div>
                 <div>
-                  <h3 className="font-serif-editorial text-xl font-medium text-[#f6f5f0]">
+                  <h3 className="font-serif-editorial text-xl font-medium text-[#efe8da]">
                     {partner.name},{' '}
                     <span className="font-sans text-sm font-medium text-[#9ad1bd]">
                       {partner.credentials}
@@ -47,13 +47,13 @@ export function TeamSection() {
                 </div>
               </div>
 
-              <p className="mt-5 type-sm font-medium text-[#f6f5f0]">{partner.focus}</p>
+              <p className="mt-5 type-sm font-medium text-[#efe8da]">{partner.focus}</p>
               <p className="mt-2 type-sm text-[#c2cdc8]">{partner.bio}</p>
             </article>
           ))}
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-white/[0.12] pt-8">
+        <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-[#efe8da]/[0.14] pt-8">
           {CREDENTIALS.map((credential) => (
             <span
               key={credential}

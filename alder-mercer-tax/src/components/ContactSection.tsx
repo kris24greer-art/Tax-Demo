@@ -23,16 +23,16 @@ interface SubmissionRecord {
 
 function MedfordOfficeMap() {
   return (
-    <div className="mt-8 overflow-hidden rounded-lg border border-[#19201d]/[0.1] bg-[#f2f0ea]">
+    <div className="mt-8 overflow-hidden rounded-lg border border-[#19201d]/[0.12] bg-[#dfd6c3]">
       <svg
         viewBox="0 0 480 220"
         role="img"
         aria-label="Map showing Alder & Mercer CPAs at 201 West Main Street in downtown Medford, Oregon"
         className="w-full h-auto block"
       >
-        <rect width="480" height="220" fill="#efede6" />
+        <rect width="480" height="220" fill="#d7ceba" />
         {/* Quiet downtown street grid */}
-        <g stroke="#d8d4c8" strokeWidth="1.2">
+        <g stroke="#c4ba9f" strokeWidth="1.2">
           <line x1="0" y1="62" x2="480" y2="62" />
           <line x1="0" y1="158" x2="480" y2="158" />
           <line x1="110" y1="0" x2="110" y2="220" />
@@ -43,33 +43,33 @@ function MedfordOfficeMap() {
         <path
           d="M 412 0 C 402 74, 424 142, 405 220"
           fill="none"
-          stroke="#c5dad3"
+          stroke="#afc7be"
           strokeWidth="12"
         />
         {/* West Main Street & Central Ave */}
-        <line x1="0" y1="110" x2="480" y2="110" stroke="#c8c2b2" strokeWidth="7" />
-        <line x1="274" y1="0" x2="274" y2="220" stroke="#c8c2b2" strokeWidth="5.5" />
+        <line x1="0" y1="110" x2="480" y2="110" stroke="#b4a98e" strokeWidth="7" />
+        <line x1="274" y1="0" x2="274" y2="220" stroke="#b4a98e" strokeWidth="5.5" />
 
         {/* Street Labels */}
-        <text x="20" y="102" fill="#505b56" fontSize="11" fontFamily="Inter, sans-serif">
+        <text x="20" y="102" fill="#444e49" fontSize="11" fontFamily="Inter, sans-serif">
           West Main St
         </text>
-        <text x="282" y="28" fill="#505b56" fontSize="11" fontFamily="Inter, sans-serif">
+        <text x="282" y="28" fill="#444e49" fontSize="11" fontFamily="Inter, sans-serif">
           Central Ave
         </text>
-        <text x="355" y="205" fill="#505b56" fontSize="10.5" fontFamily="Inter, sans-serif">
+        <text x="355" y="205" fill="#444e49" fontSize="10.5" fontFamily="Inter, sans-serif">
           Bear Creek
         </text>
 
         {/* Office Marker */}
         <circle cx="215" cy="110" r="14" fill="#1e5645" fillOpacity="0.16" />
-        <circle cx="215" cy="110" r="6" fill="#1e5645" stroke="#faf9f6" strokeWidth="2" />
+        <circle cx="215" cy="110" r="6" fill="#1e5645" stroke="#efe8da" strokeWidth="2" />
         <rect x="130" y="128" width="170" height="32" rx="5" fill="#142923" />
         <text
           x="215"
           y="148"
           textAnchor="middle"
-          fill="#faf9f6"
+          fill="#efe8da"
           fontSize="11.5"
           fontWeight="500"
           fontFamily="Inter, sans-serif"
@@ -139,7 +139,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="border-t border-[#19201d]/[0.08] bg-[#faf9f6] py-20 sm:py-28"
+      className="border-t border-[#19201d]/[0.1] bg-[#eae2d2] py-20 sm:py-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
@@ -148,13 +148,13 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
             <h2 id="contact-heading" className="type-heading text-[#142923]">
               Start with a quiet conversation.
             </h2>
-            <p className="mt-4 type-body text-[#505b56]">
+            <p className="mt-4 type-body text-[#444e49]">
               No sales pressure and no need to upload documents today. Pick a convenient time below,
               and a senior partner will confirm your complimentary 20-minute introductory call
               within one business day.
             </p>
 
-            <dl className="mt-8 space-y-4 border-t border-[#19201d]/[0.1] pt-6 type-sm">
+            <dl className="mt-8 space-y-4 border-t border-[#19201d]/[0.12] pt-6 type-sm">
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#1e5645]" />
                 <div>
@@ -199,7 +199,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#1e5645]" />
                 <div>
                   <dt className="sr-only">Hours</dt>
-                  <dd className="text-[#505b56]">{FIRM.hours}</dd>
+                  <dd className="text-[#444e49]">{FIRM.hours}</dd>
                 </div>
               </div>
             </dl>
@@ -209,7 +209,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
 
           {/* Right Column: Simple, Calm Consultation Request with 20-Min Slot Picker */}
           <div className="lg:col-span-7">
-            <div className="rounded-lg border border-[#19201d]/[0.12] bg-[#f2f0ea] p-7 sm:p-10">
+            <div className="rounded-lg border border-[#19201d]/[0.14] bg-[#dfd6c3] p-7 sm:p-10">
               {submitted ? (
                 <div>
                   <div className="flex items-center gap-3 text-[#1e5645]">
@@ -219,26 +219,26 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                     </h3>
                   </div>
 
-                  <p className="mt-4 type-body text-[#505b56]">
+                  <p className="mt-4 type-body text-[#444e49]">
                     Thank you, <span className="font-medium text-[#19201d]">{submitted.name}</span>.
                     We have reserved your preferred time window and will send a calendar confirmation
                     to <span className="font-medium text-[#19201d]">{submitted.contact}</span>{' '}
                     within one business day.
                   </p>
 
-                  <dl className="mt-6 space-y-3 rounded-md border border-[#19201d]/[0.1] bg-[#faf9f6] p-5 type-sm">
+                  <dl className="mt-6 space-y-3 rounded-md border border-[#19201d]/[0.12] bg-[#efe8da] p-5 type-sm">
                     <div className="flex flex-wrap justify-between gap-2">
-                      <dt className="text-[#505b56]">Requested time</dt>
+                      <dt className="text-[#444e49]">Requested time</dt>
                       <dd className="font-medium text-[#142923]">
                         {submitted.slot} ({submitted.format})
                       </dd>
                     </div>
-                    <div className="flex flex-wrap justify-between gap-2 border-t border-[#19201d]/[0.08] pt-3">
-                      <dt className="text-[#505b56]">Topic</dt>
+                    <div className="flex flex-wrap justify-between gap-2 border-t border-[#19201d]/[0.1] pt-3">
+                      <dt className="text-[#444e49]">Topic</dt>
                       <dd className="font-medium text-[#142923]">{submitted.topic}</dd>
                     </div>
-                    <div className="flex flex-wrap justify-between gap-2 border-t border-[#19201d]/[0.08] pt-3">
-                      <dt className="text-[#505b56]">Assigned partner</dt>
+                    <div className="flex flex-wrap justify-between gap-2 border-t border-[#19201d]/[0.1] pt-3">
+                      <dt className="text-[#444e49]">Assigned partner</dt>
                       <dd className="font-medium text-[#142923]">
                         {submitted.topic.includes('IRS')
                           ? 'Julian Mercer, CPA, EA'
@@ -249,15 +249,15 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                       </dd>
                     </div>
                     {submitted.notes && (
-                      <div className="border-t border-[#19201d]/[0.08] pt-3">
-                        <dt className="text-[#505b56]">Your note</dt>
+                      <div className="border-t border-[#19201d]/[0.1] pt-3">
+                        <dt className="text-[#444e49]">Your note</dt>
                         <dd className="mt-1 text-[#19201d]">{submitted.notes}</dd>
                       </div>
                     )}
                   </dl>
 
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
-                    <p className="type-sm text-[#505b56]">
+                    <p className="type-sm text-[#444e49]">
                       {submitted.isSample
                         ? 'Sample confirmation preview for demonstration.'
                         : 'Need to speak sooner? Call (541) 772-4180.'}
@@ -277,13 +277,13 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                     <h3 className="type-subhead text-[#142923]">
                       Request a complimentary 20-minute call
                     </h3>
-                    <p className="mt-1.5 type-sm text-[#505b56]">
+                    <p className="mt-1.5 type-sm text-[#444e49]">
                       Choose a preferred time window and how you would like to meet.
                     </p>
                   </div>
 
                   {/* Meeting Format + Upcoming 20-Min Time Slots */}
-                  <div className="space-y-3 rounded-md border border-[#19201d]/[0.1] bg-[#faf9f6] p-4 sm:p-5">
+                  <div className="space-y-3 rounded-md border border-[#19201d]/[0.12] bg-[#efe8da] p-4 sm:p-5">
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <span className="inline-flex items-center gap-1.5 type-sm font-medium text-[#142923]">
                         <Calendar className="h-4 w-4 text-[#1e5645]" />
@@ -293,7 +293,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                       <div
                         role="radiogroup"
                         aria-label="Meeting format"
-                        className="inline-flex rounded-md border border-[#19201d]/[0.14] bg-[#f2f0ea] p-0.5"
+                        className="inline-flex rounded-md border border-[#19201d]/[0.16] bg-[#dfd6c3] p-0.5"
                       >
                         {CALL_FORMATS.map((item) => {
                           const active = format === item;
@@ -306,8 +306,8 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                               onClick={() => setFormat(item)}
                               className={`rounded px-2.5 py-1 text-[13px] font-medium t-surface cursor-pointer ${
                                 active
-                                  ? 'bg-[#142923] text-[#faf9f6]'
-                                  : 'text-[#505b56] hover:text-[#142923]'
+                                  ? 'bg-[#142923] text-[#efe8da]'
+                                  : 'text-[#444e49] hover:text-[#142923]'
                               }`}
                             >
                               {item}
@@ -333,8 +333,8 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                             onClick={() => setSlot(item)}
                             className={`rounded-md border px-3 py-2 text-left type-sm font-medium tabular t-surface cursor-pointer ${
                               active
-                                ? 'border-[#1e5645] bg-[#1e5645]/[0.08] text-[#142923]'
-                                : 'border-[#19201d]/[0.12] bg-[#faf9f6] text-[#505b56] hover:border-[#1e5645]/40 hover:text-[#142923]'
+                                ? 'border-[#1e5645] bg-[#1e5645]/[0.1] text-[#142923]'
+                                : 'border-[#19201d]/[0.14] bg-[#eae2d2] text-[#444e49] hover:border-[#1e5645]/45 hover:text-[#142923]'
                             }`}
                           >
                             {item}
@@ -359,7 +359,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Jane Miller"
-                        className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.18] bg-[#faf9f6] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#78837e] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
+                        className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.2] bg-[#efe8da] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#636d68] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
                       />
                     </div>
 
@@ -377,7 +377,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                         value={contact}
                         onChange={(e) => setContact(e.target.value)}
                         placeholder="jane@example.com"
-                        className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.18] bg-[#faf9f6] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#78837e] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
+                        className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.2] bg-[#efe8da] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#636d68] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
                       />
                     </div>
                   </div>
@@ -393,7 +393,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                       id="contact-topic"
                       value={topic}
                       onChange={(e) => setTopic(e.target.value)}
-                      className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.18] bg-[#faf9f6] px-3.5 py-2.5 type-body text-[#19201d] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
+                      className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.2] bg-[#efe8da] px-3.5 py-2.5 type-body text-[#19201d] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
                     >
                       {INQUIRY_TOPICS.map((item) => (
                         <option key={item} value={item}>
@@ -408,7 +408,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                       htmlFor="contact-notes"
                       className="block type-sm font-medium text-[#142923]"
                     >
-                      A brief note <span className="font-normal text-[#505b56]">(optional)</span>
+                      A brief note <span className="font-normal text-[#444e49]">(optional)</span>
                     </label>
                     <textarea
                       id="contact-notes"
@@ -416,7 +416,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                       value={notes}
                       onChange={(e) => setNotes(e.target.value)}
                       placeholder="Share anything helpful, such as your business type or questions. Please do not include Social Security numbers or sensitive files here."
-                      className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.18] bg-[#faf9f6] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#78837e] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
+                      className="mt-1.5 w-full rounded-md border border-[#19201d]/[0.2] bg-[#efe8da] px-3.5 py-2.5 type-body text-[#19201d] placeholder:text-[#636d68] focus:border-[#1e5645] focus:outline-none focus:ring-2 focus:ring-[#1e5645]/25"
                     />
                   </div>
 
@@ -429,7 +429,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                   <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:justify-between">
                     <button
                       type="submit"
-                      className="inline-flex min-h-[48px] items-center justify-center rounded-md bg-[#1e5645] px-6 py-3 type-body font-medium text-[#faf9f6] hover:bg-[#164234] t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#f2f0ea]"
+                      className="inline-flex min-h-[48px] items-center justify-center rounded-md bg-[#1e5645] px-6 py-3 type-body font-medium text-[#efe8da] hover:bg-[#164234] t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfd6c3]"
                     >
                       Request an introductory call
                     </button>
@@ -437,7 +437,7 @@ export function ContactSection({ preselectedTopic }: ContactSectionProps) {
                     <button
                       type="button"
                       onClick={handlePreviewSample}
-                      className="type-sm font-medium text-[#505b56] underline decoration-[#505b56]/40 underline-offset-4 hover:text-[#142923] t-surface cursor-pointer text-left sm:text-right"
+                      className="type-sm font-medium text-[#444e49] underline decoration-[#444e49]/40 underline-offset-4 hover:text-[#142923] t-surface cursor-pointer text-left sm:text-right"
                     >
                       Preview confirmation screen
                     </button>

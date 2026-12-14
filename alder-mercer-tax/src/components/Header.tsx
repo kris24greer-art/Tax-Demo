@@ -25,13 +25,13 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
   return (
     <div className="sticky top-0 z-40">
       {/* Whisper-quiet seasonal availability bar */}
-      <div className="bg-[#142923] text-[#e6ece9]">
+      <div className="bg-[#142923] text-[#dfd8c8]">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-2 sm:px-8 text-[13px] leading-snug">
           <p className="truncate">{FIRM.seasonalNotice}</p>
           <button
             type="button"
             onClick={onOpenPortal}
-            className="hidden sm:inline-flex items-center gap-1.5 font-medium text-[#9ad1bd] hover:text-[#faf9f6] whitespace-nowrap shrink-0 t-surface cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-1.5 font-medium text-[#9ad1bd] hover:text-[#efe8da] whitespace-nowrap shrink-0 t-surface cursor-pointer"
           >
             <Lock className="h-3.5 w-3.5" />
             <span>Client Portal</span>
@@ -39,7 +39,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
         </div>
       </div>
 
-      <header className="border-b border-[#19201d]/[0.09] bg-[#faf9f6]/95 backdrop-blur-md">
+      <header className="border-b border-[#19201d]/[0.11] bg-[#eae2d2]/95 backdrop-blur-md">
         <div className="mx-auto flex h-[74px] max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
           <a
             href="#top"
@@ -63,7 +63,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
                   e.preventDefault();
                   handleLink(link.id);
                 }}
-                className="type-sm font-medium text-[#505b56] hover:text-[#142923] whitespace-nowrap t-surface"
+                className="type-sm font-medium text-[#444e49] hover:text-[#142923] whitespace-nowrap t-surface"
               >
                 {link.label}
               </a>
@@ -82,7 +82,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
             <button
               type="button"
               onClick={() => handleLink('contact')}
-              className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#1e5645] px-4 py-2 type-sm font-medium text-[#faf9f6] hover:bg-[#164234] whitespace-nowrap t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#faf9f6]"
+              className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#1e5645] px-4 py-2 type-sm font-medium text-[#efe8da] hover:bg-[#164234] whitespace-nowrap t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#eae2d2]"
             >
               Schedule a call
             </button>
@@ -92,7 +92,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
             <a
               href={FIRM.phoneHref}
               aria-label={`Call ${FIRM.phoneDisplay}`}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#19201d]/[0.14] text-[#142923] hover:bg-[#f2f0ea] t-surface"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#19201d]/[0.16] text-[#142923] hover:bg-[#dfd6c3] t-surface"
             >
               <Phone className="h-4 w-4" />
             </a>
@@ -102,7 +102,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileOpen}
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#19201d]/[0.14] text-[#142923] hover:bg-[#f2f0ea] t-surface cursor-pointer"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-[#19201d]/[0.16] text-[#142923] hover:bg-[#dfd6c3] t-surface cursor-pointer"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -110,7 +110,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
         </div>
 
         {mobileOpen && (
-          <div className="border-t border-[#19201d]/[0.09] bg-[#faf9f6] px-5 py-6 lg:hidden">
+          <div className="border-t border-[#19201d]/[0.11] bg-[#eae2d2] px-5 py-6 lg:hidden">
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
               {NAV_LINKS.map((link) => (
                 <a
@@ -120,7 +120,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
                     e.preventDefault();
                     handleLink(link.id);
                   }}
-                  className="rounded-md px-2 py-3 type-body font-medium text-[#19201d] hover:bg-[#f2f0ea] t-surface"
+                  className="rounded-md px-2 py-3 type-body font-medium text-[#19201d] hover:bg-[#dfd6c3] t-surface"
                 >
                   {link.label}
                 </a>
@@ -131,14 +131,14 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
                   setMobileOpen(false);
                   onOpenPortal();
                 }}
-                className="flex items-center gap-2 rounded-md px-2 py-3 type-body font-medium text-[#1e5645] hover:bg-[#f2f0ea] text-left t-surface cursor-pointer"
+                className="flex items-center gap-2 rounded-md px-2 py-3 type-body font-medium text-[#1e5645] hover:bg-[#dfd6c3] text-left t-surface cursor-pointer"
               >
                 <Lock className="h-4 w-4" />
                 <span>Existing Client Portal</span>
               </button>
             </nav>
 
-            <div className="mt-5 flex flex-col gap-3 border-t border-[#19201d]/[0.09] pt-5">
+            <div className="mt-5 flex flex-col gap-3 border-t border-[#19201d]/[0.11] pt-5">
               <a
                 href={FIRM.phoneHref}
                 className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[#19201d]/[0.18] px-4 py-2.5 type-body font-medium text-[#142923] tabular"
@@ -150,7 +150,7 @@ export function Header({ onNavigateSection, onOpenPortal }: HeaderProps) {
               <button
                 type="button"
                 onClick={() => handleLink('contact')}
-                className="inline-flex min-h-[46px] items-center justify-center rounded-md bg-[#1e5645] px-4 py-2.5 type-body font-medium text-[#faf9f6] hover:bg-[#164234] t-surface cursor-pointer"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-md bg-[#1e5645] px-4 py-2.5 type-body font-medium text-[#efe8da] hover:bg-[#164234] t-surface cursor-pointer"
               >
                 Schedule a 20-minute intro call
               </button>

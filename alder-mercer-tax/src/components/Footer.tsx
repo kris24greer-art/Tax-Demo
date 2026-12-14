@@ -9,14 +9,14 @@ export function Footer({ onNavigateSection, onOpenPortal }: FooterProps) {
   return (
     <footer className="bg-[#142923] text-[#c2cdc8] py-14">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="flex flex-col justify-between gap-8 border-b border-white/[0.12] pb-8 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-8 border-b border-[#efe8da]/[0.14] pb-8 md:flex-row md:items-end">
           <div>
-            <p className="font-serif-editorial text-xl font-medium text-[#f6f5f0]">{FIRM.name}</p>
+            <p className="font-serif-editorial text-xl font-medium text-[#efe8da]">{FIRM.name}</p>
             <p className="mt-2 type-sm text-[#c2cdc8]">
               {FIRM.addressLine1}, {FIRM.addressLine2} ·{' '}
               <a
                 href={FIRM.phoneHref}
-                className="text-[#f6f5f0] hover:text-[#9ad1bd] tabular t-surface"
+                className="text-[#efe8da] hover:text-[#9ad1bd] tabular t-surface"
               >
                 {FIRM.phoneDisplay}
               </a>
@@ -39,7 +39,7 @@ export function Footer({ onNavigateSection, onOpenPortal }: FooterProps) {
                   e.preventDefault();
                   onNavigateSection(item.id);
                 }}
-                className="text-[#c2cdc8] hover:text-[#f6f5f0] t-surface"
+                className="text-[#c2cdc8] hover:text-[#efe8da] t-surface"
               >
                 {item.label}
               </a>
@@ -47,7 +47,7 @@ export function Footer({ onNavigateSection, onOpenPortal }: FooterProps) {
             <button
               type="button"
               onClick={onOpenPortal}
-              className="font-medium text-[#9ad1bd] hover:text-[#f6f5f0] t-surface cursor-pointer"
+              className="font-medium text-[#9ad1bd] hover:text-[#efe8da] t-surface cursor-pointer"
             >
               Client Portal
             </button>

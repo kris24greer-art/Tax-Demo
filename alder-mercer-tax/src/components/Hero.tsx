@@ -10,7 +10,7 @@ export function Hero({ onScheduleCall }: HeroProps) {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="bg-[#faf9f6] pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28"
+      className="bg-[#eae2d2] pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
@@ -24,7 +24,7 @@ export function Hero({ onScheduleCall }: HeroProps) {
               Steady tax counsel for Southern Oregon businesses and families.
             </h1>
 
-            <p className="mt-6 max-w-[52ch] type-body text-[#505b56]">
+            <p className="mt-6 max-w-[52ch] type-body text-[#444e49]">
               Year-round small business tax planning, personal and multi-state return preparation,
               and calm IRS or Oregon DOR representation from our office in downtown Medford.
             </p>
@@ -33,7 +33,7 @@ export function Hero({ onScheduleCall }: HeroProps) {
               <button
                 type="button"
                 onClick={onScheduleCall}
-                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-md bg-[#1e5645] px-6 py-3 type-body font-medium text-[#faf9f6] hover:bg-[#164234] t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#faf9f6]"
+                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-md bg-[#1e5645] px-6 py-3 type-body font-medium text-[#efe8da] hover:bg-[#164234] t-surface cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1e5645] focus-visible:ring-offset-2 focus-visible:ring-offset-[#eae2d2]"
               >
                 <span>Schedule a 20-minute intro call</span>
                 <ArrowRight className="h-4 w-4" />
@@ -48,8 +48,8 @@ export function Hero({ onScheduleCall }: HeroProps) {
               </a>
             </div>
 
-            <div className="mt-10 border-t border-[#19201d]/[0.1] pt-6">
-              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 type-sm text-[#505b56]">
+            <div className="mt-10 border-t border-[#19201d]/[0.12] pt-6">
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 type-sm text-[#444e49]">
                 <span className="inline-flex items-center gap-1.5 font-medium text-[#19201d]">
                   <Star className="h-4 w-4 fill-[#1e5645] text-[#1e5645]" />
                   <span>{FIRM.ratingSummary}</span>
@@ -61,7 +61,7 @@ export function Hero({ onScheduleCall }: HeroProps) {
           </div>
 
           <div className="lg:col-span-6">
-            <figure className="overflow-hidden rounded-lg border border-[#19201d]/[0.1] bg-[#f2f0ea]">
+            <figure className="overflow-hidden rounded-lg border border-[#19201d]/[0.12] bg-[#dfd6c3]">
               <div className="aspect-[4/3] w-full overflow-hidden">
                 <img
                   src="/images/hero-office.webp"
@@ -69,7 +69,7 @@ export function Hero({ onScheduleCall }: HeroProps) {
                   className="h-full w-full object-cover object-center"
                 />
               </div>
-              <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-[#19201d]/[0.08] px-5 py-3.5 type-sm text-[#505b56]">
+              <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-[#19201d]/[0.1] px-5 py-3.5 type-sm text-[#444e49]">
                 <span className="font-medium text-[#19201d]">{FIRM.addressLine1}, Medford</span>
                 <span>{FIRM.hours}</span>
               </figcaption>

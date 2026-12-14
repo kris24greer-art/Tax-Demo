@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  /* Warm Editorial CPA Palette */
-  --color-paper: #faf9f6;
-  --color-linen: #f2f0ea;
+  /* Low-Glare Warm Cream Editorial CPA Palette */
+  --color-paper: #eae2d2;
+  --color-linen: #dfd6c3;
+  --color-cream-card: #efe8da;
   --color-evergreen: #142923;
   --color-evergreen-surface: #1b362e;
   --color-pine: #1e5645;
   --color-pine-hover: #164234;
   --color-sage-ink: #9ad1bd;
   --color-ink: #19201d;
-  --color-ink-muted: #505b56;
-  --color-ink-light: #f6f5f0;
+  --color-ink-muted: #444e49;
+  --color-ink-light: #efe8da;
   --color-ink-light-muted: #c2cdc8;
 
   /* Editorial Serif + Clean Sans */
@@ -22,7 +23,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #faf9f6;
+    background-color: #eae2d2;
     color: #19201d;
     font-family: var(--font-sans);
     text-rendering: optimizeLegibility;
@@ -30,7 +31,7 @@
 
   body {
     margin: 0;
-    background-color: #faf9f6;
+    background-color: #eae2d2;
     color: #19201d;
     font-size: 16px;
     line-height: 1.65;
